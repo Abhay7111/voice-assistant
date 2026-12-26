@@ -865,7 +865,7 @@ const wishMe = () => {
     // Always fetch data from API before processing the command
     let latestData = [];
     try {
-      const res = await axios.get('https://server-01-0cvg.onrender.com/getassistant');
+      const res = await axios.get('https://api-2-cr23.onrender.com/getassistant');
       latestData = Array.isArray(res.data) ? res.data : [];
       setData(latestData);
     } catch (err) {
@@ -1140,7 +1140,7 @@ const handleStartListening = () => {
 
     prefetchingRef.current = true;
     try {
-      const res = await axios.get('https://server-01-0cvg.onrender.com/getassistant');
+      const res = await axios.get('https://api-2-cr23.onrender.com/getassistant');
       const assistantData = Array.isArray(res.data) ? res.data : [];
       setData(assistantData);
       dataLoadedRef.current = true;
@@ -1257,7 +1257,7 @@ const handleStartListening = () => {
           file: ''
         };
 
-        const response = await fetch('https://server-01-0cvg.onrender.com/postassistant/', {
+        const response = await fetch('https://api-2-cr23.onrender.com/postassistant/', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json'
@@ -1322,7 +1322,7 @@ const handleStartListening = () => {
           file: ''
         };
 
-        const response = await fetch('https://server-01-0cvg.onrender.com/postassistant', {
+        const response = await fetch('https://api-2-cr23.onrender.com/postassistant', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json'
@@ -1620,7 +1620,7 @@ const handleStartListening = () => {
 
     const fetchData = async () => {
       try {
-        const res = await axios.get('https://server-01-0cvg.onrender.com/getassistant');
+        const res = await axios.get('https://api-2-cr23.onrender.com/getassistant');
         setData(Array.isArray(res.data) ? res.data : []);
         setDataLoaded(true);
         dataLoadedRef.current = true;
