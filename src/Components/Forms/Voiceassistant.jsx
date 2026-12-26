@@ -46,7 +46,7 @@ function Assistant() {
     const fetchCategories = async () => {
       setLoadingCategories(true);
       try {
-        const res = await fetch('https://server-01-v2cx.onrender.com/getassistant');
+        const res = await fetch('https://api-2-cr23.onrender.com/getassistant');
         if (res.ok) {
           const data = await res.json();
           let cats = Array.from(
@@ -89,7 +89,7 @@ function Assistant() {
     let submitData = { ...formData };
 
     try {
-      const response = await fetch('https://server-01-v2cx.onrender.com/postassistant', {
+      const response = await fetch('https://api-2-cr23.onrender.com/postassistant', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
