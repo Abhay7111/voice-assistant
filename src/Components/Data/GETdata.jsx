@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
 
-const API_URL = "https://server-01-v2cx.onrender.com/getassistant";
+const API_URL = "https://api-2-cr23.onrender.com/getassistant";
 
 export const GetData = () => {
   const [data, setData] = useState([]);
